@@ -1,0 +1,14 @@
+{
+  "title": "镜心金浪日轮",
+  "source": "本项目自制。以合成参数训练的 tide-mlp-1 配合可控曲线生成，AI 辅助，仅作样例。",
+  "scope": [
+    "repo_review",
+    "demo",
+    "rebuild"
+  ],
+  "review": "demo_only",
+  "confirmed": true,
+  "sha256": "146611a4db706ecbc93ae3d3f06d2d60bd9844a46d942585825b2e7264b0a7db",
+  "fiction_only": true,
+  "ai_disclosed": true
+}

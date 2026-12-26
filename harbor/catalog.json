@@ -1,0 +1,296 @@
+[
+  {
+    "id": "jewelry",
+    "unit": {"zh": "件", "en": "pieces"},
+    "name": "黄金珠宝",
+    "aliases": ["珠宝", "黄金", "吊坠", "首饰", "pendant", "jewelry", "jewellery"],
+    "source": "合成资料 · 弧形吊坠样册",
+    "version": "1.0",
+    "review": "demo_only",
+    "rights": "自制产品说明，限本地样品演示。外来图案须另核授权。",
+    "policy": {"role": "首饰跟单岗", "priority_qty": 100, "standard_hours": 24, "priority_hours": 8},
+    "product": {"zh": "潮线弧形吊坠", "en": "Tide arc pendant"},
+    "headline": {"zh": "从弧线轮廓到花瓣纹样", "en": "An arc silhouette with petal details"},
+    "keywords": {
+      "zh": ["弧形吊坠", "潮线首饰", "花瓣纹吊坠", "首饰打样"],
+      "en": ["arc pendant", "tidal line jewelry", "petal motif", "pendant sampling"]
+    },
+    "sections": {
+      "scene": {
+        "question": "弧形吊坠适合哪些场景？",
+        "terms": ["日常配饰", "系列礼赠", "everyday accessories"],
+        "zh": "同一弧形底版可供日常配饰试戴与系列礼赠选款，比较潮线和花瓣两种表面纹样。",
+        "en": "Compare tidal lines and petal motifs on the same arc silhouette for everyday accessories or small gift collections."
+      },
+      "sample": {
+        "question": "吊坠打样要确认什么？",
+        "terms": ["吊环净空", "链扣", "吊环尺寸", "bail clearance"],
+        "zh": "打样前确认吊坠外廓尺寸、吊环净空和目标链扣的最宽处。先用素面样核对穿链与佩戴方向，再签认纹样。",
+        "en": "Confirm the outline dimensions, bail clearance and widest part of the clasp. Test chain fit and orientation on a plain sample before approving the motif."
+      },
+      "custom": {
+        "question": "能定制哪些纹样与表面效果？",
+        "terms": ["表面效果", "花瓣纹", "潮线纹", "matte finish"],
+        "zh": "可选潮线纹或花瓣纹，表面可试亮面与细哑面。涉及加石、改动吊环或改变壁厚时，先交工艺师复核。",
+        "en": "Choose tidal lines or petals and compare polished and satin finishes. Changes to stones, the bail or wall thickness require a craft review."
+      },
+      "quality": {
+        "question": "吊坠质检时如何检查边缘和吊环？",
+        "terms": ["毛刺", "焊点", "边缘", "burrs"],
+        "zh": "对照签样检查纹样方向、边缘毛刺和吊环连接处。用约定链扣试穿，记录卡阻、划痕与返工位置。",
+        "en": "Check motif orientation, edge burrs and the bail joint against the approved sample. Test the agreed clasp and record snags, scratches and areas for rework."
+      },
+      "quote": {
+        "question": "批量询价要提供哪些资料？",
+        "terms": ["成色资料", "包装分档", "metal fineness"],
+        "zh": "请列出目标材质与成色、单件尺寸、各款数量、包装分档和目的市场。金料计价基准与样费由业务人员确认。",
+        "en": "List the metal and target fineness, dimensions, quantities by design, packaging options and destination market. Staff confirm the metal pricing basis and sample fee."
+      }
+    }
+  },
+  {
+    "id": "wood",
+    "unit": {"zh": "片", "en": "panels"},
+    "name": "古典硬木家具",
+    "aliases": ["硬木", "家具", "木作", "木面板", "榫卯", "hardwood", "furniture", "joinery"],
+    "source": "合成资料 · 硬木面板样册",
+    "version": "1.0",
+    "review": "demo_only",
+    "rights": "自制面板说明，限本地样品演示。木种来源与商用许可须另验。",
+    "policy": {"role": "木作项目岗", "priority_qty": 20, "standard_hours": 36, "priority_hours": 12},
+    "product": {"zh": "花瓣纹硬木面板", "en": "Petal hardwood panel"},
+    "headline": {"zh": "用边框样段核对花瓣浅浮雕", "en": "Check petal relief against a frame sample"},
+    "keywords": {
+      "zh": ["硬木面板", "花瓣浅浮雕", "柜门嵌板", "榫卯试装"],
+      "en": ["hardwood panel", "petal relief", "cabinet insert", "joinery trial"]
+    },
+    "sections": {
+      "scene": {
+        "question": "硬木面板适用哪些家具场景？",
+        "terms": ["柜门嵌板", "屏风", "屏芯", "cabinet insert"],
+        "zh": "花瓣浅浮雕面板用于柜门嵌板或室内屏风小样，便于比较木纹方向、边框宽度与留白。",
+        "en": "Compare grain direction, frame width and spacing on shallow relief panels for cabinet doors or indoor screens."
+      },
+      "sample": {
+        "question": "硬木面板打样前要核对哪些尺寸？",
+        "terms": ["框槽", "伸缩余量", "榫卯试装", "groove depth"],
+        "zh": "提供框槽净宽、槽深、面板厚度与木纹方向，标注预留伸缩余量。先做边框样段试装榫卯，再确认整板。",
+        "en": "Specify groove width and depth, panel thickness, grain direction and movement allowance. Test a short frame joint before approving the full panel."
+      },
+      "custom": {
+        "question": "面板有哪些可选的纹样与涂饰？",
+        "terms": ["涂饰", "边框宽度", "纹样疏密", "finish samples"],
+        "zh": "可调整花瓣疏密、边框宽度和纹样朝向。涂饰用同批木料做小色板，改雕深或改槽位须复核剩余厚度。",
+        "en": "Adjust petal spacing, frame width and motif orientation. Test finishes on matching stock. Changes in relief depth or groove position require a thickness review."
+      },
+      "quality": {
+        "question": "如何验收面板试装和表面处理？",
+        "terms": ["翘曲", "逆纹崩边", "含水率", "warping"],
+        "zh": "按签样核对槽口配合、面板翘曲、逆纹崩边和涂饰色差。记录含水率与测量环境，偏差交木作师复核。",
+        "en": "Check groove fit, warping, grain tear-out and finish color against the approved sample. Record moisture content and test conditions for review."
+      },
+      "quote": {
+        "question": "木作询价单要列哪些信息？",
+        "terms": ["木种来源", "装箱要求", "wood species"],
+        "zh": "按规格列出木种与来源要求、成品长宽厚、每款片数、涂饰、装箱要求和目的市场。跨境用材文件另行核验。",
+        "en": "List species and sourcing requirements, finished dimensions, units per design, finish, packing and market. Cross-border timber paperwork needs separate review."
+      }
+    }
+  },
+  {
+    "id": "apparel",
+    "unit": {"zh": "双", "en": "pairs"},
+    "name": "鞋服制造",
+    "aliases": ["鞋服", "鞋面", "鞋楦", "服装", "鞋码", "footwear", "shoe upper", "apparel"],
+    "source": "合成资料 · 针织鞋面样册",
+    "version": "1.0",
+    "review": "demo_only",
+    "rights": "自制针织设计说明，限本地样品演示。未包含第三方商标。",
+    "policy": {"role": "鞋服版房跟单岗", "priority_qty": 300, "standard_hours": 24, "priority_hours": 6},
+    "product": {"zh": "弧纹针织鞋面", "en": "Arc knit shoe upper"},
+    "headline": {"zh": "按鞋楦和尺码核对弧纹位置", "en": "Align knit arcs to the last and size"},
+    "keywords": {
+      "zh": ["针织鞋面", "弧纹配色", "鞋楦适配", "鞋面打样"],
+      "en": ["knit shoe upper", "arc colorways", "last fitting", "footwear sampling"]
+    },
+    "sections": {
+      "scene": {
+        "question": "针织鞋面适用什么场景？",
+        "terms": ["休闲鞋", "配色评审", "casual shoes"],
+        "zh": "供休闲鞋系列选色和样鞋评审，便于观察弧纹在左右脚与不同尺码之间的衔接。",
+        "en": "Review colorways for casual shoes and compare arc placement across left and right uppers and sizes."
+      },
+      "sample": {
+        "question": "鞋面打样要给版房哪些资料？",
+        "terms": ["基准尺码", "楦型", "试套", "base size"],
+        "zh": "确认鞋楦编号、基准尺码、脚背关键围度与缝份。先做一双基准样试套，再决定放码范围。",
+        "en": "Confirm the last code, base size, instep measurements and seam allowance. Fit one base pair before grading across sizes."
+      },
+      "custom": {
+        "question": "鞋面可以定制哪些配色与细节？",
+        "terms": ["纱线", "边口", "弧纹宽度", "yarn colors"],
+        "zh": "可选纱线配色、弧纹宽度和边口处理。改变组织密度后需重新检查伸缩与套楦效果。",
+        "en": "Choose yarn colors, arc width and edge finish. Changes in knit density require a new stretch and last fit review."
+      },
+      "quality": {
+        "question": "成双鞋面如何验收？",
+        "terms": ["跳针", "断纱", "成双色差", "dropped stitches"],
+        "zh": "按码核对左右脚纹样定位、成双色差、跳针、断纱和边口尺寸，异常样单独标记批次。",
+        "en": "Check motif alignment, color matching, dropped stitches, broken yarns and edge dimensions by size. Flag affected lots."
+      },
+      "quote": {
+        "question": "鞋面批量报价需要哪些分档？",
+        "terms": ["尺码配比", "每色双数", "size breakdown"],
+        "zh": "列明每色双数、尺码配比、纱线要求、辅料范围、装袋方式和目的市场，另列开发样与大货。",
+        "en": "List pairs per color, size breakdown, yarn, trims, bagging and market. Separate development samples from production quantities."
+      }
+    }
+  },
+  {
+    "id": "wellness",
+    "unit": {"zh": "个", "en": "pieces"},
+    "name": "医疗健康（非诊疗用品）",
+    "aliases": ["医疗健康", "收纳套", "收纳袋", "收纳包", "wellness", "organizer pouch"],
+    "source": "合成资料 · 普通织物收纳样册",
+    "version": "1.0",
+    "review": "demo_only",
+    "rights": "自制普通收纳用品说明，限本地样品演示。无诊疗、疗效或防护主张。",
+    "policy": {"role": "日用品跟单岗", "priority_qty": 200, "standard_hours": 24, "priority_hours": 8},
+    "product": {"zh": "分格织物收纳包", "en": "Fabric organizer pouch"},
+    "headline": {"zh": "按日常物件的尺寸选择分格", "en": "Size pockets for everyday items"},
+    "keywords": {
+      "zh": ["织物收纳包", "分格收纳", "拉链袋", "日常整理"],
+      "en": ["fabric organizer pouch", "pocket layout", "zip pouch", "everyday storage"]
+    },
+    "sections": {
+      "scene": {
+        "question": "织物收纳包适合什么日常场景？",
+        "terms": ["日常整理", "随身整理", "daily organization"],
+        "zh": "用于日常文具与随身小物分类。仅展示普通织物用品，不涉及诊疗、无菌储存或防护功能。",
+        "en": "Organize stationery and everyday items. This ordinary fabric pouch has no medical, sterile storage or protective function."
+      },
+      "sample": {
+        "question": "收纳包打样需要哪些尺寸？",
+        "terms": ["物件外形", "开口宽度", "opening width"],
+        "zh": "只需提供物件外形尺寸、分格数量、开口宽度与面料偏好。使用空白尺寸块试装，不收集个人或健康资料。",
+        "en": "Specify item dimensions, pocket count, opening width and fabric choice. Use blank fit blocks and leave out personal and health details."
+      },
+      "custom": {
+        "question": "收纳包能定制哪些结构？",
+        "terms": ["隔层", "拉链方向", "分格结构", "pocket layout"],
+        "zh": "可调整隔层布局、拉链方向、织带颜色与空白标签位。样稿只使用通用图形或编号。",
+        "en": "Adjust pocket layout, zipper direction, webbing color and blank label placement. Use generic icons or codes on samples."
+      },
+      "quality": {
+        "question": "收纳包如何检查车缝与拉链？",
+        "terms": ["车缝", "卡链", "线头", "zipper travel"],
+        "zh": "按签样检查车缝平整度、分格尺寸、拉链顺滑度与残留线头。检查范围仅限普通日用品外观与结构。",
+        "en": "Compare seam flatness, pocket size, zipper travel and loose threads with the approved sample. Checks cover ordinary appearance and construction only."
+      },
+      "quote": {
+        "question": "普通收纳包询价需要什么？",
+        "terms": ["面料克重", "装袋规格", "fabric weight"],
+        "zh": "按款列出面料克重、分格数量、拉链类型、装袋规格、数量和目的市场。无需提供使用者信息。",
+        "en": "List fabric weight, pocket count, zipper type, packing, quantities and market. No end-user information is needed."
+      }
+    }
+  },
+  {
+    "id": "carving",
+    "unit": {"zh": "块", "en": "plaques"},
+    "name": "传统雕刻",
+    "aliases": ["石雕", "石刻", "石牌", "传统雕刻", "stone carving", "stone plaque"],
+    "source": "合成资料 · 石刻样牌样册",
+    "version": "1.0",
+    "review": "demo_only",
+    "rights": "自制抽象线刻说明，限本地样品演示。不主张传统技法或文化原型的专有权。",
+    "policy": {"role": "雕刻项目岗", "priority_qty": 30, "standard_hours": 48, "priority_hours": 16},
+    "product": {"zh": "潮线石刻样牌", "en": "Tidal line stone plaque"},
+    "headline": {"zh": "用小样比较线刻深浅和触感", "en": "Compare incised lines on a small plaque"},
+    "keywords": {
+      "zh": ["石刻样牌", "潮线线刻", "桌面陈设", "线槽试刻"],
+      "en": ["stone plaque", "tidal line engraving", "desk display", "groove sample"]
+    },
+    "sections": {
+      "scene": {
+        "question": "石刻样牌适用什么陈设场景？",
+        "terms": ["桌面陈设", "材质选样", "desk display"],
+        "zh": "桌面陈设样牌以自制抽象潮线呈现石纹和线槽的关系，仅供材质与构图选样。",
+        "en": "Compare the grain and incised lines on an original abstract desk plaque when selecting stone and composition."
+      },
+      "sample": {
+        "question": "石刻打样先试刻什么？",
+        "terms": ["试刻", "余料", "最细转角", "test cut"],
+        "zh": "确认石材批次、厚度和图稿比例，用同批余料试刻最细转角与交叉线，检查崩口后再做整牌。",
+        "en": "Confirm the stone lot, thickness and artwork scale. Test tight turns and intersections on an offcut from the same lot and check for chips."
+      },
+      "custom": {
+        "question": "样牌可选哪些外形与线刻细节？",
+        "terms": ["外框轮廓", "倒角", "槽宽", "bevel"],
+        "zh": "可选外框轮廓、倒角和线条疏密。更改槽宽或线深须先复核石材裂隙与图稿授权。",
+        "en": "Choose the outline, bevel and line spacing. Changes to groove width or depth require stone and artwork rights review."
+      },
+      "quality": {
+        "question": "石牌验收需要看哪些位置？",
+        "terms": ["崩口", "裂隙", "底座接触面", "chipped edges"],
+        "zh": "对照签样检查边角崩口、贯穿裂隙、线槽连续性与底座接触面，记录异常位置并交复核。",
+        "en": "Compare chipped edges, cracks, groove continuity and base contact with the approved sample. Record defects for review."
+      },
+      "quote": {
+        "question": "石刻批量询价要报哪些参数？",
+        "terms": ["底座要求", "防磕包装", "impact protection"],
+        "zh": "准备石材类别、样牌尺寸、线稿版本、底座要求、分款数量、目的市场与防磕包装要求。",
+        "en": "Provide the stone type, plaque dimensions, drawing revision, base requirements, quantities by design, market and packing for impact protection."
+      }
+    }
+  },
+  {
+    "id": "heritage",
+    "unit": {"zh": "组", "en": "sets"},
+    "name": "非遗工艺美术",
+    "aliases": ["非遗", "编织杯垫", "手编", "杯垫", "woven coaster", "handwoven"],
+    "source": "合成资料 · 手编杯垫样册",
+    "version": "1.0",
+    "review": "demo_only",
+    "rights": "自制几何纹说明，限本地样品演示。未使用传承人、真实技艺谱系或独占性表述。",
+    "policy": {"role": "手作协作岗", "priority_qty": 80, "standard_hours": 36, "priority_hours": 12},
+    "product": {"zh": "花瓣手编杯垫", "en": "Handwoven petal coaster"},
+    "headline": {"zh": "以几何花瓣比对编织密度", "en": "Compare weave density in a petal motif"},
+    "keywords": {
+      "zh": ["手编杯垫", "几何花瓣", "编织小样", "桌面礼品"],
+      "en": ["handwoven coaster", "geometric petals", "weave sample", "table gift"]
+    },
+    "sections": {
+      "scene": {
+        "question": "手编杯垫适合什么场景？",
+        "terms": ["桌面礼品", "成组陈列", "table gift"],
+        "zh": "自制几何花瓣用于桌面礼品成组陈列。图样仅作当代设计演示，不作历史复原或传承身份认定。",
+        "en": "Display original geometric petals in a table gift set. This contemporary design makes no historical or heritage certification claim."
+      },
+      "sample": {
+        "question": "杯垫打样前要确认什么？",
+        "terms": ["试编", "编织密度", "色卡", "weave density"],
+        "zh": "选定线材、色卡、目标直径与边缘做法，先试编一段花瓣，比较编织密度和成品平整度。",
+        "en": "Confirm the fiber, color card, diameter and edge finish. Weave a petal section to review density and flatness first."
+      },
+      "custom": {
+        "question": "杯垫可以定制哪些配色和图样？",
+        "terms": ["花瓣数量", "收边方式", "图样授权", "petal count"],
+        "zh": "可调整花瓣数量、双色组合与收边方式。新增图样须核对作者授权、使用范围、署名与期限。",
+        "en": "Adjust petal count, two-color combinations and edge finish. New motifs require review of permission, scope, attribution and term."
+      },
+      "quality": {
+        "question": "手编杯垫质检看哪些细节？",
+        "terms": ["松线", "收边牢度", "平整度", "loose ends"],
+        "zh": "按签样检查直径、平整度、松线、收边牢度与成组色差，手工差异范围须先约定。",
+        "en": "Check diameter, flatness, loose ends, edge security and color consistency as a set. Agree on handmade variation before production."
+      },
+      "quote": {
+        "question": "手编礼品询价如何列明数量？",
+        "terms": ["每组片数", "包装层级", "pieces per set"],
+        "zh": "列出线材与色号、每组片数、组数、包装层级、图样授权范围和目的市场，预留人工排期复核。",
+        "en": "List fiber and color codes, pieces per set, set count, packing, motif usage rights and market. Staff review handwork capacity."
+      }
+    }
+  }
+]

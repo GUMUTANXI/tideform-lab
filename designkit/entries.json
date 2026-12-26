@@ -1,0 +1,96 @@
+[
+  {
+    "id": "J01", "track": "jewelry", "title": "双弧归叶", "revision": "v2",
+    "concept": "两条错位弧线合成叶尖。人工调整连接处，保留素面试穿区域。",
+    "rights": {"source": "自制双弧草图与修订稿", "revision": "v2", "scope": ["design"], "commercial": false, "reviewed": true, "ai_note": "模拟生成线条变体，人工重绘吊环。"},
+    "conflicts": ["R2"],
+    "cards_revision": "v2",
+    "cards": {"R1": [9, 9, 8, 8, 9], "R4": [9, 9, 9, 8, 8], "R3": [8, 9, 9, 9, 9]},
+    "appeal": {"state": "none"},
+    "craft": {"initial": "revise", "initial_revision": "v1", "human": "pass", "revision": "v2", "note": "初稿链扣空间不足。修订后核对吊环净空与链扣最宽处，模拟复核通过。"},
+    "sample": {"id": "SJ01", "revision": "v2", "decision": "pass", "note": "素面样穿链方向和边缘处理符合模拟签样记录。"}
+  },
+  {
+    "id": "J02", "track": "jewelry", "title": "圆隙折光", "revision": "v1",
+    "concept": "沿圆环下缘留出不对称空隙，用细哑面区分前后。",
+    "rights": {"source": "自制圆环轮廓稿", "revision": "v1", "scope": ["design"], "commercial": false, "reviewed": true, "ai_note": "模拟比较明暗配色，人工确定留白。"},
+    "conflicts": [],
+    "cards_revision": "v1",
+    "cards": {"R1": [8, 8, 8, 8, 8], "R2": [9, 8, 8, 8, 9], "R3": [8, 9, 8, 7, 8]},
+    "appeal": {"state": "rejected", "reviewer": "V2", "note": "核对三张原卡与录入值一致。个人审美分歧未发现程序错误。"},
+    "craft": {"initial": "pass", "initial_revision": "v1", "human": "pass", "revision": "v1", "note": "模拟复核吊环与连接过渡。"},
+    "sample": {"id": "SJ02", "revision": "v1", "decision": "pass", "note": "表面分区及方向符合模拟签样记录。"}
+  },
+  {
+    "id": "J03", "track": "jewelry", "title": "悬瓣留白", "revision": "v1",
+    "concept": "三片镂空花瓣相叠，末端仅在一个细点相接。",
+    "rights": {"source": "自制镂空花瓣稿", "revision": "v1", "scope": ["design"], "commercial": false, "reviewed": true, "ai_note": "模拟生成叠瓣轮廓，人工决定保留单点连接。"},
+    "conflicts": [],
+    "cards_revision": "v1",
+    "cards": {"R1": [10, 8, 9, 9, 9], "R2": [10, 9, 9, 9, 9], "R3": [9, 9, 9, 8, 10]},
+    "appeal": {"state": "none"},
+    "craft": {"initial": "revise", "initial_revision": "v1", "human": "hold", "revision": "v1", "note": "花瓣末端仅有单点连接。先增加过渡面，再提交新版本复核。"},
+    "sample": {"id": "SJ03", "revision": "v1", "decision": "pending", "note": "暂停打样。"}
+  },
+  {
+    "id": "J04", "track": "jewelry", "title": "半月回纹", "revision": "v1",
+    "concept": "以两个反向半月形成可辨识的正面朝向。",
+    "rights": {"source": "自制半月构图稿", "revision": "v1", "scope": ["design"], "commercial": false, "reviewed": true, "ai_note": "模拟比较纹样朝向，人工保留一处开口。"},
+    "conflicts": [],
+    "cards_revision": "v1",
+    "cards": {"R1": [8, 9, 8, 8, 8], "R2": [9, 9, 8, 8, 8], "R3": [9, 8, 8, 9, 9]},
+    "appeal": {"state": "none"},
+    "craft": {"initial": "pass", "initial_revision": "v1", "human": "pass", "revision": "v1", "note": "已复核开口和边缘处理说明。"},
+    "sample": {"id": "SJ04", "revision": "v1", "decision": "pending", "note": "缺正反面试戴方向的样件对照，等待模拟签样。"}
+  },
+  {
+    "id": "W01", "track": "wood", "title": "错瓣方窗", "revision": "v2",
+    "concept": "在方形嵌板上错开两排花瓣，为边框留出连续素面。",
+    "rights": {"source": "自制方窗浮雕线稿与修订稿", "revision": "v2", "scope": ["design"], "commercial": false, "reviewed": true, "ai_note": "模拟比较花瓣间距，人工重排边界并补画框槽剖面。"},
+    "conflicts": [],
+    "cards_revision": "v2",
+    "cards": {"R1": [9, 8, 8, 8, 9], "R2": [8, 9, 8, 9, 9], "R3": [8, 8, 9, 9, 5]},
+    "spread_review": {"reviewer": "V1", "note": "过程记录分差达到四级，核对录入记录，转交独立纠错。"},
+    "sealed_card": {"judge": "R3", "revision": "v2", "scores": [8, 8, 9, 9, 9]},
+    "appeal": {
+      "state": "upheld", "reviewer": "V2", "note": "模拟原始签存卡为 9 分，录入误写为 5 分。只更正该项并重排赛道。",
+      "correction": {"judge": "R3", "criterion": "process", "before": 5, "after": 9}
+    },
+    "craft": {"initial": "revise", "initial_revision": "v1", "human": "pass", "revision": "v2", "note": "初稿雕纹侵入框槽。修订后保留边框素面并标出伸缩余量，模拟复核通过。"},
+    "sample": {"id": "SW01", "revision": "v2", "decision": "pass", "note": "边框样段的试装与表面小样符合模拟签样记录。"}
+  },
+  {
+    "id": "W02", "track": "wood", "title": "平行浅纹", "revision": "v1",
+    "concept": "平行折线顺木纹展开，在嵌板边缘逐步收束。",
+    "rights": {"source": "自制平行线面板稿", "revision": "v1", "scope": ["design"], "commercial": false, "reviewed": true, "ai_note": "模拟生成节奏变化，人工简化折线。"},
+    "conflicts": ["R3"],
+    "cards_revision": "v1",
+    "cards": {"R1": [8, 8, 8, 8, 8], "R2": [9, 8, 8, 8, 8], "R4": [8, 9, 9, 9, 9]},
+    "appeal": {"state": "none"},
+    "craft": {"initial": "pass", "initial_revision": "v1", "human": "pass", "revision": "v1", "note": "模拟核对木纹方向、余量与试装步骤。"},
+    "sample": {"id": "SW02", "revision": "v1", "decision": "pass", "note": "模拟框槽配合与表面平整度记录一致。"}
+  },
+  {
+    "id": "W03", "track": "wood", "title": "折面方格", "revision": "v1",
+    "concept": "以交错方格构成浅浮雕。缺少一张参考稿的来源记录。",
+    "rights": {"source": "", "revision": "v1", "scope": ["design"], "commercial": false, "reviewed": false, "ai_note": "模拟生成重复方格，参考稿来源未填。"},
+    "conflicts": [],
+    "cards_revision": null,
+    "cards": {},
+    "appeal": {"state": "none"},
+    "craft": {"initial": "hold", "initial_revision": "v1", "human": "hold", "revision": "v1", "note": "材料不全，未启动评估。"},
+    "sample": {"id": "SW03", "revision": "v1", "decision": "pending", "note": "未安排样品。"}
+  },
+  {
+    "id": "W04", "track": "wood", "title": "折枝排列", "revision": "v1",
+    "concept": "将几何折枝按疏密排入长条嵌板，未充分说明边缘收刀次序。",
+    "rights": {"source": "自制几何折枝排列稿", "revision": "v1", "scope": ["design"], "commercial": false, "reviewed": true, "ai_note": "模拟比较密度，人工选取轮廓。"},
+    "conflicts": [],
+    "cards_revision": "v1",
+    "cards": {"R1": [9, 9, 8, 8, 8], "R2": [5, 6, 6, 6, 6], "R3": [6, 6, 7, 7, 7]},
+    "spread_review": {"reviewer": "V1", "note": "总分差超过阈值，复核无录入或回避错误，保留原始差异。"},
+    "appeal": {"state": "none"},
+    "craft": {"initial": "hold", "initial_revision": "v1", "human": "hold", "revision": "v1", "note": "未进入打样。"},
+    "sample": {"id": "SW04", "revision": "v1", "decision": "pending", "note": "未安排样品。"}
+  }
+]

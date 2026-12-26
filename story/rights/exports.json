@@ -1,0 +1,267 @@
+{
+  "revision": "1.0",
+  "assets": {
+    "board.jpg": {
+      "source_ids": [
+        "story",
+        "characters",
+        "pattern",
+        "lock",
+        "scenery",
+        "motion"
+      ],
+      "sha256": "7e80649548da94bcae8b831d40cdeea069fa101c864ede7857dcae4353b65ad3",
+      "title": "《缺一瓣的光》十九镜分镜总图",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "ear-petal.svg": {
+      "source_ids": [
+        "lock",
+        "motion"
+      ],
+      "sha256": "379873eee92c3c30a93309516d203ec057764e4df43e328c9d3a0fb39789ab52",
+      "title": "花瓣耳坠",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "lantern.svg": {
+      "source_ids": [
+        "scenery",
+        "motion"
+      ],
+      "sha256": "d1cd074284d543ebb42bb27291fb5a90dd912a6997da1c2394c8f9cf8fc1e51e",
+      "title": "第三盏湾灯",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "open-ring.svg": {
+      "source_ids": [
+        "lock",
+        "motion",
+        "pattern"
+      ],
+      "sha256": "3623e09a72ac015513a7aed25554c5acfb2d53593dc13590147f2d6fd7e0e34f",
+      "title": "缺瓣镜环",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "packet.svg": {
+      "source_ids": [
+        "scenery",
+        "motion"
+      ],
+      "sha256": "cb57d398fcb0b57e791a06f063283f4ec10af6b62201d434bd6ba76f55c419ac",
+      "title": "送灯船",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "poster.jpg": {
+      "source_ids": [
+        "story",
+        "characters",
+        "pattern",
+        "lock",
+        "scenery",
+        "motion"
+      ],
+      "sha256": "6e7f2654955228f70aead5615c70ee47a6825c01b62237bd5208bc7b041b78e4",
+      "title": "《缺一瓣的光》双守护者横海报",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "tide-lock.svg": {
+      "source_ids": [
+        "lock",
+        "motion",
+        "pattern"
+      ],
+      "sha256": "ea18d98a16b4ceb01400f54a3e642f52af894818b432a332b6e0e022356d1b47",
+      "title": "合瓣镜环",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "tinghui-guide.jpg": {
+      "source_ids": [
+        "story",
+        "characters",
+        "lock",
+        "motion"
+      ],
+      "sha256": "a7ae94cf41b89425da0b86cff393e0d5a6e0f031727d8ea7c49fed19f5a8bfed",
+      "title": "听洄角色设定卡",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "tinghui-reach.svg": {
+      "source_ids": [
+        "characters",
+        "lock",
+        "motion"
+      ],
+      "sha256": "9b3dddca3dfc5615ed5052ba81f122a0b718ed88f36cdf86a1c488d1a7459ac1",
+      "title": "听洄 · 报平安",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "tinghui-signal.svg": {
+      "source_ids": [
+        "characters",
+        "lock",
+        "motion"
+      ],
+      "sha256": "4ae49c6c87988161080e264fe30c7d51100f0c5109ba6b300fc6f1e78501c02b",
+      "title": "听洄 · 凝听",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "tinghui.svg": {
+      "source_ids": [
+        "characters",
+        "lock",
+        "motion"
+      ],
+      "sha256": "f3ae326265a491a52b856a6531e269dfaeeb9cd5cbc0a4e8a3b91c28f1831935",
+      "title": "听洄 · 静候",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "zhaowan-guide.jpg": {
+      "source_ids": [
+        "story",
+        "characters",
+        "lock",
+        "motion",
+        "pattern"
+      ],
+      "sha256": "29797bff91b0ac42b0a555db2cb18eb3a0461301b1dfbe185e6ab12984bdc219",
+      "title": "照湾角色设定卡",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "zhaowan-reach.svg": {
+      "source_ids": [
+        "characters",
+        "lock",
+        "motion"
+      ],
+      "sha256": "f9263a1000cd2d9a84b400c3f81ee641dbd46062d7297eabacb00ea3188a354c",
+      "title": "照湾 · 递环",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "zhaowan-signal.svg": {
+      "source_ids": [
+        "characters",
+        "lock",
+        "motion"
+      ],
+      "sha256": "44bb28b62b8b19057d1ead5726fa0ad11deed60000e60db5ab1f7c5c027cc3d8",
+      "title": "照湾 · 示警",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    },
+    "zhaowan.svg": {
+      "source_ids": [
+        "characters",
+        "lock",
+        "motion"
+      ],
+      "sha256": "8cf0610439aed156f5dcdf72695a85c7b654c521b04ec36b0db6c6d4f8bf6c7a",
+      "title": "照湾 · 眺望",
+      "source": "本项目的自制源文件与角色关节程序导出，来源分组见 source_ids。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true
+    }
+  },
+  "scope_note": "每份衍生资产仅可在 rights/catalog.json 中所有对应源素材授权范围的交集内使用。"
+}

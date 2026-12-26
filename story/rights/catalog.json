@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "title": "湾灯记 · 缺一瓣的光",
+  "revision": "1.0",
+  "notice": "confirmed 只表示已核对样例来源和演示用途，不代表外部权利人签章或已获商业发行许可。",
+  "excluded": [
+    "traditional_archetypes",
+    "religious_site_names",
+    "third_party_materials"
+  ],
+  "public_release": false,
+  "merchandising": false,
+  "disclosures": {
+    "real_people": false,
+    "real_venues": false,
+    "real_history": false,
+    "real_craft_claims": false,
+    "ai_assisted": true,
+    "fiction": true
+  },
+  "materials": [
+    {
+      "id": "story",
+      "title": "《湾灯记 · 缺一瓣的光》剧本与分镜",
+      "source": "本项目新编虚构故事，角色称谓、虚构湾灯与两短一长的约定仅服务剧情。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true,
+      "files": {
+        "episode.json": "6b1ebc9ef145463cbf5fbb419c95a84e33965901649b04817347f05726fac211"
+      }
+    },
+    {
+      "id": "characters",
+      "title": "照湾与听洄双守护者",
+      "source": "本项目自制角色几何、关节和表情，AI 辅助设计。仅记录这两套具体形象的演示范围。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true,
+      "files": {
+        "cast.py": "09c0ea52f9f3d9674631381fd48d466a4d318ee563d6f7865ba9b178f0ca78d3"
+      }
+    },
+    {
+      "id": "lock",
+      "title": "合瓣镜环与花瓣耳坠",
+      "source": "本项目自制六瓣、镜环、金线与雕刻视觉几何，非历史复原或实际生产图纸。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true,
+      "files": {
+        "motifs.py": "01cc079dafba61f2d1ab8874240ac92726e9a8c0fa7b7a1b70a1eccf71ae62a9"
+      }
+    },
+    {
+      "id": "scenery",
+      "title": "虚构港湾、湾灯、小船与主观海图",
+      "source": "本项目自制路径、矢量场景与等深线，未引用地图、照片或真实地名。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true,
+      "files": {
+        "bay.py": "5849e57d0b586f9355be7feece38c0efba3f755d1a65e6f3e78ec9ee84b6c79f",
+        "chart.py": "00b0a09c26533503c48b489bc40820cdb58d60250d80e7ac9e457c5f1d16717b",
+        "harbor.py": "ebb4ec2e463e736ecda00fc6c805868335c4285227e0f94ee85684b73299f5a7"
+      }
+    },
+    {
+      "id": "motion",
+      "title": "镜头、印刷质感与字幕排版",
+      "source": "本项目自制动画代码与固定种子程序纹理。文字使用本机开放字体渲染，字体文件不随样片分发。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true,
+      "files": {
+        "plates.py": "2cd1807e233ac9129b36e8ea2c339727321804e310adb89eb437705be7e94227",
+        "press.py": "f274a560013e9a04fa8276adb16764d4990dc7a0008ac1ef8d6355c8893ec8c1",
+        "theatre.py": "2a2e7bfa8273e67c0340324a1bac8349661b0f9f01130f0c17b9de756e26a407",
+        "vector.py": "c9db3b0bd31ef5efe176cecb4bae58b6036064c9f555831c23f56ba9e5bad4bb"
+      }
+    },
+    {
+      "id": "pattern",
+      "title": "镜心金浪日轮",
+      "source": "本项目自制。以合成参数训练的 tide-mlp-1 配合可控曲线生成，AI 辅助，仅作样例。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true,
+      "files": {
+        "assets/inlay.png": "146611a4db706ecbc93ae3d3f06d2d60bd9844a46d942585825b2e7264b0a7db"
+      }
+    },
+    {
+      "id": "dub",
+      "title": "合成英文对白、非音乐音效与英文字幕",
+      "source": "本次生成的两名虚构角色英文对白、海湾环境声、木梆与金属拟音，经剪辑混合，自编英文字幕。无配乐，未使用真人声音样本。",
+      "scope": [
+        "repo_review",
+        "demo",
+        "rebuild"
+      ],
+      "review": "demo_only",
+      "confirmed": true,
+      "files": {
+        "mix.m4a": "0f8b8f34d7b5b0126cfda7b7a8015667aab177531c10f6fdd814fd73884a6bf5",
+        "subtitles.en.srt": "e0ae93f8464a6ae2ce30e3020618e115bed8fe6992760ead28edd904d9a933ab"
+      }
+    }
+  ]
+}

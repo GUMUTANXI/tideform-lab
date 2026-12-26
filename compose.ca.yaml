@@ -1,0 +1,7 @@
+services:
+  app:
+    build:
+      secrets: [ca_bundle]
+secrets:
+  ca_bundle:
+    file: ${TIDE_CA_BUNDLE:?Specify an absolute trusted PEM bundle path}

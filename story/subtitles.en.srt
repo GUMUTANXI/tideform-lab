@@ -1,0 +1,35 @@
+1
+00:00:04,100 --> 00:00:07,800
+Echo, the third lantern's gone out!
+
+2
+00:00:08,400 --> 00:00:12,950
+Shh... Someone's tapping on a hull.
+
+3
+00:00:13,200 --> 00:00:16,700
+Two short, one long. It's the lantern boat!
+
+4
+00:00:17,300 --> 00:00:21,100
+There! They're heading straight for the reef!
+
+5
+00:00:21,700 --> 00:00:25,500
+Glimmer, quick! Give me your mirror ring!
+
+6
+00:00:25,900 --> 00:00:29,500
+My ring? It's still missing a petal!
+
+7
+00:00:30,000 --> 00:00:34,200
+The last petal... It's on my earring.
+
+8
+00:00:41,900 --> 00:00:45,800
+They're turning! They can see the light!
+
+9
+00:00:46,700 --> 00:00:51,650
+Listen... That's the signal. They're safe.

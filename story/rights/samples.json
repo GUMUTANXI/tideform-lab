@@ -1,0 +1,14 @@
+{
+  "notice":"全部为合成测试值，不对应任何工厂、许可证、检测机构或实际合格报告。",
+  "base":{"artwork_match":true,"scope_checked":true,"traceable":true,"safety_file":true,"labels_checked":true},
+  "cases":[
+    {"lot":"P-01","profile":"pendant","expected":"REVIEW","data":{"profile_error_mm":0.20,"sharp_edges":0,"joint_report":true,"metal_report":true}},
+    {"lot":"P-02","profile":"pendant","expected":"HOLD","data":{"profile_error_mm":0.31,"sharp_edges":1,"joint_report":false,"metal_report":true}},
+    {"lot":"W-01","profile":"wear","expected":"REVIEW","data":{"placement_error_mm":0.7,"rub_report":true,"wear_report":true,"pair_alignment":true}},
+    {"lot":"W-02","profile":"wear","expected":"HOLD","data":{"placement_error_mm":1.2,"rub_report":true,"wear_report":false,"pair_alignment":false}},
+    {"lot":"C-01","profile":"wood","expected":"REVIEW","data":{"profile_error_mm":0.3,"structural_cracks":0,"origin_and_moisture":true,"stability_report":true,"coating_report":true}},
+    {"lot":"C-02","profile":"wood","expected":"HOLD","data":{"profile_error_mm":0.4,"structural_cracks":1,"origin_and_moisture":false,"stability_report":false,"coating_report":true}},
+    {"lot":"G-01","profile":"gift","expected":"REVIEW","data":{"registration_error_mm":0.5,"delta_e_00":3.0,"pack_damage":0,"use_classified":true}},
+    {"lot":"G-02","profile":"gift","expected":"HOLD","data":{"registration_error_mm":0.6,"delta_e_00":3.4,"pack_damage":1,"use_classified":false,"scope_checked":false}}
+  ]
+}

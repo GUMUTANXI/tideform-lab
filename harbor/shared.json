@@ -1,0 +1,49 @@
+{
+  "markets": {
+    "EU": {"zh": "欧洲", "en": "Europe"},
+    "NA": {"zh": "北美", "en": "North America"},
+    "APAC": {"zh": "亚太", "en": "Asia Pacific"},
+    "OTHER": {"zh": "其他市场", "en": "Other markets"}
+  },
+  "topics": {
+    "sample": {"zh": "申请样品", "en": "Sample request"},
+    "quote": {"zh": "批量询价", "en": "Volume pricing inquiry"},
+    "custom": {"zh": "定制需求", "en": "Customization"}
+  },
+  "channels": {
+    "site": {"zh": "产品站", "en": "Product site"},
+    "event": {"zh": "展会模拟", "en": "Trade show demo"},
+    "referral": {"zh": "转介模拟", "en": "Referral demo"}
+  },
+  "sections": {
+    "scene": {
+      "zh": "适用场景",
+      "en": "Uses",
+      "terms": ["场景", "用途", "适合哪里", "适合什么", "使用场合", "适用", "有什么用", "use case", "used for", "uses", "suitable for"]
+    },
+    "sample": {
+      "zh": "打样准备",
+      "en": "Sample preparation",
+      "terms": ["打样", "样品", "样件", "试样", "样板", "样稿", "首件", "sample", "samples", "sampling", "prototype"]
+    },
+    "custom": {
+      "zh": "可选规格",
+      "en": "Customization options",
+      "terms": ["定制", "可选", "能改", "改款", "做哪些调整", "规格选项", "custom", "customization", "customize", "options", "variants"]
+    },
+    "quality": {
+      "zh": "验收要点",
+      "en": "Inspection checklist",
+      "terms": ["验收", "质检", "品控", "质量", "检验", "检查", "瑕疵", "验货", "quality", "inspection", "inspect", "checklist", "defects"]
+    },
+    "quote": {
+      "zh": "询价资料",
+      "en": "Requesting a quote",
+      "terms": ["询盘", "报价", "询价", "报盘", "计价依据", "quote", "quotation", "pricing inquiry", "rfq"]
+    }
+  },
+  "notice": {
+    "zh": "合成产品与流程演示。请勿提交身份、健康或联系方式信息。仅在本地保存模拟询盘，不对外发送。价格与交期须由业务人员另行核实。",
+    "en": "Demo products and workflow. Do not submit identity, health or contact details. Requests stay in this local demo. Pricing and dates require staff review."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "revision": "demo-1",
+  "notice": "仅为虚构内部样品的筛查示例。数字是示范封样偏差，不是行业标准、法规限值或安全保证。",
+  "common": [
+    {"field":"artwork_match","label":"图案及附件状态与签样一致","op":"yes","action":"核对版本、耳钩、瓣数和镜心"},
+    {"field":"scope_checked","label":"已核对当前样品审阅范围","op":"yes","action":"查授权矩阵，停止超范围使用"},
+    {"field":"traceable","label":"批次与材料记录可追溯","op":"yes","action":"补批号、料号、工厂和签样编号"},
+    {"field":"safety_file","label":"用途及目的地安全资料齐备","op":"yes","action":"暂停并提交质量与法规负责人"},
+    {"field":"labels_checked","label":"标识与宣传材料经核对","op":"yes","action":"复核材质、年龄、AI 标识和来源声明"}
+  ],
+  "profiles": {
+    "pendant": {
+      "name":"珠宝吊饰",
+      "rules":[
+        {"field":"profile_error_mm","label":"外轮廓绝对偏差","op":"max","limit":0.2,"unit":"mm","action":"复测签样基准并调整模具或抛光余量"},
+        {"field":"sharp_edges","label":"锐边或毛刺处数","op":"count_max","limit":0,"unit":"处","action":"隔离并复查边缘与倒角"},
+        {"field":"joint_report","label":"吊环连接与脱落测试记录","op":"yes","action":"按批准夹具、载荷和样本计划复测"},
+        {"field":"metal_report","label":"材质、镀层及适用接触要求记录","op":"yes","action":"核对材料批与检测报告"}
+      ]
+    },
+    "wear": {
+      "name":"鞋服联名",
+      "rules":[
+        {"field":"placement_error_mm","label":"图案定位绝对偏差","op":"max","limit":1.0,"unit":"mm","action":"重校版位并核对左右与尺码"},
+        {"field":"rub_report","label":"干湿摩擦与色迁移记录","op":"yes","action":"补做适用色牢度测试"},
+        {"field":"wear_report","label":"鞋面弯折或成衣洗护的适用记录","op":"yes","action":"按实际用途复测开裂、脱落、起翘及缩水"},
+        {"field":"pair_alignment","label":"方向与图案配对一致","op":"yes","action":"分码核查两角色与正反方向"}
+      ]
+    },
+    "wood": {
+      "name":"木雕收藏品",
+      "rules":[
+        {"field":"profile_error_mm","label":"外轮廓绝对偏差","op":"max","limit":0.6,"unit":"mm","action":"复查刀路与纹向，防止修磨穿透薄处"},
+        {"field":"structural_cracks","label":"结构裂纹处数","op":"count_max","limit":0,"unit":"处","action":"隔离并检查含水率、拼接及运输变化"},
+        {"field":"origin_and_moisture","label":"树种、来源与目标环境含水记录","op":"yes","action":"核材种与来源单据，按目标环境复测"},
+        {"field":"stability_report","label":"底座稳定及连接检查","op":"yes","action":"核底座、重心和装配间隙"},
+        {"field":"coating_report","label":"涂层固化和适用接触检查","op":"yes","action":"复核涂装批次及适用检测"}
+      ]
+    },
+    "gift": {
+      "name":"文创礼赠",
+      "rules":[
+        {"field":"registration_error_mm","label":"印刷套准绝对偏差","op":"max","limit":0.5,"unit":"mm","action":"校正套版与裁切线"},
+        {"field":"delta_e_00","label":"与认可色样的色差","op":"max","limit":3.0,"unit":"ΔE00","action":"按约定测量条件重打色样"},
+        {"field":"pack_damage","label":"包装破损件数","op":"count_max","limit":0,"unit":"件","action":"核实内托和运输保护"},
+        {"field":"use_classified","label":"年龄、接触用途与部件风险分类","op":"yes","action":"按实际商品分类转交适用安全评估"}
+      ]
+    }
+  }
+}

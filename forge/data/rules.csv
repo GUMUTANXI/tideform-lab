@@ -1,0 +1,17 @@
+规则编号,类别,工序,判定量,判定名称,比较,阈值,单位,风险说明
+RJ1,jewelry,铸造,length_mm,吊坠总长,<=,55,mm,超出单件铸型的长度余量
+RJ2,jewelry,铸造,wall_mm,铸件壁厚,>=,0.8,mm,薄壁区容易欠铸或变形
+RJ3,jewelry,镶嵌,prong_mm,镶爪厚度,>=,0.45,mm,合爪时可能弯折或松脱
+RJ4,jewelry,镶嵌,stone_mm,主石直径,<=,6,mm,主石超出标准托座的包覆范围
+RJ5,jewelry,錾刻,line_mm,錾线宽度,>=,0.25,mm,细线抛光后容易丢失纹样
+RJ6,jewelry,錾刻,depth_mm,錾纹深度,<=,0.4,mm,深錾可能导致纹路边缘起裂
+RJ7,jewelry,錾刻,residual_mm,錾后余壁,>=,0.6,mm,壁厚减去錾深后的余壁不足
+RW1,wood,榫卯,tenon_mm,榫头厚度,>=,6,mm,过薄的榫头容易沿木纹折断
+RW2,wood,榫卯,cheek_mm,单侧卯壁,>=,4,mm,居中开卯后单侧余量不足
+RW3,wood,雕刻,width_mm,面板宽度,<=,480,mm,超出单块板的稳定夹持范围
+RW4,wood,榫卯,panel_mm,面板厚度,<=,36,mm,面板超过标准榫肩的设计厚度
+RW5,wood,雕刻,line_mm,雕刻线宽,>=,1.5,mm,刀路过密可能造成崩边
+RW6,wood,雕刻,depth_mm,浮雕深度,<=,10,mm,深槽可能积屑并留下烧痕
+RW7,wood,雕刻,residual_mm,雕后底厚,>=,8,mm,浮雕下方底板刚度不足
+RW8,wood,表面处理,moisture_pct,涂装前含水率,>=,8,%,木材过干会增加回潮变形风险
+RW9,wood,表面处理,moisture_pct,涂装前含水率,<=,12,%,木材过湿可能导致漆膜起泡

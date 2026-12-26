@@ -1,0 +1,27 @@
+name: tideform
+services:
+  app:
+    build: .
+    image: tideform:local
+    ports:
+      - "127.0.0.1:8126:8126"
+    read_only: true
+    tmpfs:
+      - /tmp:size=128m,mode=1777
+    volumes:
+      - samples:/data
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    init: true
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import http.client as h; c=h.HTTPConnection('127.0.0.1',8126,timeout=3); c.request('GET','/health'); assert c.getresponse().status==200"
+      interval: 8s
+      timeout: 5s
+      retries: 8
+      start_period: 6s
+volumes:
+  samples:

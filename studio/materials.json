@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "design": "站内参考与改绘",
+    "jewelry": "吊坠模拟打样与订单",
+    "wood": "木作模拟打样与订单"
+  },
+  "boundary": "仅用于演示与复跑。授权字段在本地记录，不等同于对权利真实性的法律鉴定。真实签约、生产、销售及向外分发须另行核权。",
+  "origins": [
+    {"id":"R01","title":"湾灯 · 潮声","prompt":"湾灯 月亮 海浪 金边 水珠","seed":2026,"kind":"jewelry","palette":"lagoon","source":"自制矢量图谱 TF-01，湾灯镜心原稿","scope":["design","jewelry","wood"],"review":"海浪与虚构湾灯意象。演示用 AI 辅助原创，不对应真实庙宇或人物。","confirmed":true},
+    {"id":"R02","title":"玉兰 · 回春","prompt":"细线 玉兰 花瓣 对称","seed":2119,"kind":"wood","palette":"chestnut","source":"自制矢量图谱 TF-02，花瓣构成习作","scope":["design","jewelry","wood"],"review":"植物几何提炼。无真人、历史断言或传统纹样专有声明。","confirmed":true},
+    {"id":"R03","title":"北辰 · 船位","prompt":"星芒 罗盘 金色 星点","seed":2003,"kind":"jewelry","palette":"iris","source":"自制矢量图谱 TF-03，航海构成习作","scope":["design","jewelry"],"review":"原创放射构图。演示限定吊坠，不作航海仪器。","confirmed":true},
+    {"id":"R04","title":"远岫 · 汀烟","prompt":"山谷 远岫 清晨 水珠","seed":2291,"kind":"wood","palette":"sand","source":"自制矢量图谱 TF-04，海岸山景习作","scope":["design","wood"],"review":"虚构地形与叠色练习。不引用地方史料。","confirmed":true},
+    {"id":"R05","title":"扇贝 · 秋实","prompt":"贝壳 折扇 细线 金色","seed":2126,"kind":"jewelry","palette":"persimmon","source":"自制矢量图谱 TF-05，贝扇构成习作","scope":["design"],"review":"只开放站内概念探索，保留打样授权反例。","confirmed":true},
+    {"id":"R06","title":"月桥 · 落影","prompt":"桥影 平行 简洁","seed":2028,"kind":"wood","palette":"ink","source":"自制矢量图谱 TF-06，水上建筑习作","scope":["design","jewelry","wood"],"review":"拱桥为虚构图形。未复刻真实地标。","confirmed":true}
+  ]
+}

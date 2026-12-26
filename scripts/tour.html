@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'"
+    />
+    <title>潮作 Tideform · 24 份工艺回放</title>
+    <link rel="icon" href="@LOGO@" />
+    <style>
+      :root {
+        --deep: #124b3f;
+        --ink: #172e2a;
+        --mint: #d9eee4;
+        --line: #d8e1dc;
+        --muted: #556c64;
+        --rust: #953d2d;
+        --rose: #fff0ea;
+        --ivory: #f6f7f3;
+        background: var(--ivory);
+        color: var(--ink);
+        font:
+          15px/1.65 "PingFang SC",
+          "Microsoft YaHei",
+          "Noto Sans CJK SC",
+          system-ui,
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body,
+      h1,
+      h2,
+      p,
+      figure {
+        margin: 0;
+      }
+      body {
+        padding: 0 clamp(14px, 4vw, 60px) 42px;
+      }
+      main,
+      header,
+      footer {
+        max-width: 1100px;
+        margin: auto;
+      }
+      header,
+      .between,
+      .brand,
+      nav,
+      .group {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      header,
+      .between {
+        justify-content: space-between;
+      }
+      header {
+        min-height: 82px;
+        border-bottom: 1px solid var(--line);
+        padding: 15px 0;
+      }
+      .brand {
+        font-weight: 750;
+        font-size: 20px;
+        letter-spacing: 0.02em;
+        gap: 9px;
+      }
+      .brand span {
+        font-size: 14px;
+        color: var(--muted);
+        letter-spacing: 0.09em;
+      }
+      nav {
+        gap: 18px;
+      }
+      a {
+        font-weight: 650;
+        color: var(--deep);
+        text-underline-offset: 5px;
+        text-decoration-color: #9fbab0;
+      }
+      a:hover {
+        text-decoration-color: var(--deep);
+      }
+      h1 {
+        font-size: clamp(26px, 3.4vw, 44px);
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        line-height: 1.35;
+      }
+      h2 {
+        font-size: clamp(21px, 2.3vw, 27px);
+        line-height: 1.35;
+      }
+      p {
+        color: var(--muted);
+      }
+      small {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .intro {
+        margin: 29px 0 21px;
+      }
+      .intro p {
+        margin-top: 8px;
+        font-size: 16px;
+        max-width: 52em;
+      }
+      .kicker {
+        font-size: 12px;
+        letter-spacing: 0.1em;
+        font-weight: bold;
+        color: var(--deep);
+        margin-bottom: 6px;
+      }
+      button,
+      select {
+        font: inherit;
+        padding: 8px 13px;
+        border-radius: 9px;
+        background: white;
+        color: var(--deep);
+        border: 1px solid var(--line);
+        cursor: pointer;
+        max-width: 100%;
+        min-height: 40px;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #bd7625;
+        outline-offset: 3px;
+      }
+      button:hover,
+      select:hover {
+        border-color: var(--deep);
+      }
+      button[aria-pressed="true"] {
+        background: var(--deep);
+        color: white;
+        border-color: var(--deep);
+      }
+      .group {
+        gap: 6px;
+      }
+      #switcher {
+        margin-bottom: 14px;
+      }
+      #switcher select {
+        font-weight: 650;
+        min-width: 222px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: minmax(215px, 0.75fr) minmax(0, 1.9fr);
+        gap: 20px;
+        align-items: start;
+      }
+      aside,
+      .paper,
+      details.panel {
+        padding: 20px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: white;
+      }
+      aside img {
+        display: block;
+        margin: 0 auto 16px;
+        width: 100%;
+        max-width: 245px;
+        border-radius: 10px;
+        aspect-ratio: 1;
+      }
+      aside p {
+        font-size: 14px;
+        margin-top: 5px;
+      }
+      aside h2 {
+        font-size: 21px;
+        margin: 6px 0 4px;
+      }
+      .paper {
+        padding: clamp(14px, 2.3vw, 27px);
+      }
+      .label {
+        display: inline-block;
+        font-size: 13px;
+        font-weight: 650;
+        border-radius: 18px;
+        background: var(--mint);
+        color: var(--deep);
+        padding: 4px 11px;
+      }
+      .fail {
+        background: var(--rose);
+        color: var(--rust);
+      }
+      #finding {
+        margin: 8px 0 11px;
+        color: var(--ink);
+        font-size: 16px;
+        font-weight: 500;
+      }
+      .card {
+        padding: 11px 15px;
+        border-left: 3px solid var(--rust);
+        background: var(--rose);
+        border-radius: 3px 10px 10px 3px;
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+      .card p {
+        color: #6c352e;
+      }
+      .card.good {
+        border-color: #247561;
+        background: #ebf5ef;
+      }
+      .card.good p {
+        color: var(--deep);
+      }
+      #pair {
+        margin: 2px 0 6px;
+        font-weight: 650;
+        border-color: #a7bcb1;
+        background: #f5faf7;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: right;
+        font-size: 14px;
+        margin: 10px 0 8px;
+      }
+      th,
+      td {
+        font-weight: 400;
+        padding: 6px 4px;
+        border-bottom: 1px solid #e4eae6;
+      }
+      th {
+        color: var(--muted);
+        font-size: 13px;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+        padding-left: 0;
+      }
+      td:nth-child(3) {
+        font-weight: 650;
+      }
+      .accent {
+        background: var(--mint);
+        color: var(--deep);
+        font-weight: 650;
+      }
+      summary {
+        cursor: pointer;
+        color: var(--deep);
+        font-weight: 600;
+        padding: 7px 0;
+      }
+      details li {
+        padding-bottom: 6px;
+        font-size: 14px;
+      }
+      .audit {
+        padding: 10px 0;
+        font-size: 14px;
+      }
+      .audit b {
+        color: var(--ink);
+      }
+      .review {
+        border-top: 1px solid var(--line);
+        padding-top: 14px;
+        margin-top: 16px;
+      }
+      #screens {
+        padding-top: 32px;
+      }
+      #screens p {
+        margin: 7px 0 15px;
+      }
+      #picker {
+        margin-bottom: 14px;
+      }
+      figure {
+        padding: clamp(5px, 1vw, 12px);
+        border-radius: 15px;
+        background: #dee7df;
+        overflow: auto;
+      }
+      figure img {
+        display: block;
+        border-radius: 8px;
+        max-width: 100%;
+        margin: auto;
+      }
+      figure.zoom img {
+        max-width: none;
+      }
+      #caption {
+        margin: 12px 0;
+        font-size: 14px;
+      }
+      footer {
+        font-size: 13px;
+        color: var(--muted);
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+        margin-top: 28px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 810px) {
+        .grid {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        aside {
+          display: grid;
+          grid-template-columns: 26% 1fr;
+          gap: 14px;
+          align-items: center;
+          padding: 14px;
+        }
+        aside img {
+          margin: 0;
+        }
+        aside h2 {
+          font-size: 18px;
+        }
+        aside p {
+          font-size: 13px;
+        }
+        .intro p {
+          font-size: 14px;
+        }
+        .brand {
+          font-size: 18px;
+        }
+        #switcher .group {
+          width: 100%;
+        }
+        #switcher select {
+          flex: 1;
+          min-width: 0;
+        }
+        #switcher button {
+          padding: 8px 10px;
+        }
+        th,
+        td {
+          font-size: 12px;
+        }
+        th {
+          line-height: 1.35;
+        }
+        td:first-child {
+          max-width: 7em;
+        }
+        #switcher .jump {
+          font-size: 14px;
+        }
+        .intro {
+          margin-top: 19px;
+        }
+        #screens .between {
+          gap: 6px;
+        }
+        button {
+          font-size: 14px;
+        }
+      }
+      @media (max-width: 380px) {
+        #switcher .jump {
+          font-size: 12px;
+        }
+        #switcher button {
+          padding: 8px;
+        }
+        #switcher select {
+          padding: 6px;
+          font-size: 13px;
+        }
+        aside {
+          grid-template-columns: 25% 1fr;
+        }
+        nav {
+          font-size: 14px;
+        }
+        .group {
+          gap: 5px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img width="39" height="39" src="@LOGO@" alt="" />潮作 <span>TIDEFORM</span>
+      </div>
+      <nav><a href="#cases">工艺回放</a><a href="#screens">实机画面</a></nav>
+    </header>
+    <main>
+      <section class="intro" id="cases">
+        <div class="kicker">01　/　工艺初判　·　离线验证记录</div>
+        <h1>同一张图，换个工坊能做吗？</h1>
+        <p>
+          先看 0.48 mm 镶爪，再切换夹具。24 份合成尺寸单的结论和未通过项均符合预设判据，其中 8
+          份通过，16 份调整后通过。下方可逐项核对。
+        </p>
+      </section>
+      <div class="between" id="switcher">
+        <div class="group">
+          <button id="prev" aria-label="上一份">←</button
+          ><select aria-label="选择工艺样例" id="casesel"></select
+          ><button id="next" aria-label="下一份">→</button>
+        </div>
+        <div class="group">
+          <button class="jump" id="jewel">珠宝夹具对照</button
+          ><button class="jump" id="wood">木作夹台对照</button
+          ><button class="jump" id="multi">多项冲突</button>
+        </div>
+      </div>
+      <div class="grid">
+        <aside>
+          <img id="idea" alt="模型生成的纹样缩略图" width="238" height="238" />
+          <div>
+            <div class="kicker" id="ref"></div>
+            <h2 id="name"></h2>
+            <p id="context"></p>
+            <p id="hash"></p>
+          </div>
+        </aside>
+        <div class="paper">
+          <div class="between" aria-live="polite">
+            <h2 id="heading"></h2>
+            <span class="label" id="label"></span>
+          </div>
+          <p id="finding"></p>
+          <div id="faults"></div>
+          <button id="pair" hidden></button>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">参数与单位</th>
+                <th scope="col">初估</th>
+                <th scope="col">标注</th>
+                <th scope="col">调整后</th>
+              </tr>
+            </thead>
+            <tbody id="dims"></tbody>
+          </table>
+          <small
+            >初估由图案参数推算。判据采用另行标注的模拟尺寸，未从像素测量。绿色格为复测所作的改动。</small
+          >
+          <div class="audit" id="basis"></div>
+          <details>
+            <summary id="detail-title"></summary>
+            <ol id="checks"></ol>
+          </details>
+          <div class="review">
+            <b id="focus"></b>
+            <p id="advice"></p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <section id="screens" style="max-width: 1100px; margin: auto">
+      <div class="kicker">02　/　界面实测　·　桌面与手机</div>
+      <div class="between">
+        <h2>从概念到订单与内容</h2>
+        <button id="scale">原图大小</button>
+      </div>
+      <p>浏览器自动操作后截取。要生成新款、改设备或录入模拟询盘，请按仓库 README 启动本地应用。</p>
+      <div class="group" id="picker"></div>
+      <div id="caption"></div>
+      <figure id="frame" tabindex="0" aria-label="实机画面，可左右滚动查看原图">
+        <img id="still" alt="" />
+      </figure>
+    </section>
+    <footer>
+      潮作 Tideform　·　全程合成数据。22 张图对应 24
+      份工艺单，其中两组各用同图、同标注对照两家工坊。所有初判仍需工艺师复核。此文件不连接网络，不收款，不发货。
+    </footer>
+    <noscript
+      >请在浏览器中打开并允许本地脚本，以查看逐项记录。也可在仓库运行 python -m scripts.concepts --out
+      build/results.json。</noscript
+    >
+    <script type="application/json" id="records">
+      @RECORDS@
+    </script>
+    <script type="application/json" id="gallery">
+      @SCREENS@
+    </script>
+    <script>
+      "use strict";
+      const el = (id) => document.getElementById(id),
+        cases = JSON.parse(el("records").textContent),
+        gallery = JSON.parse(el("gallery").textContent);
+      const txt = (id, t) => (el(id).textContent = t);
+      function part(tag, label, parent, cls = "") {
+        const child = document.createElement(tag);
+        child.textContent = label;
+        child.className = cls;
+        parent.append(child);
+        return child;
+      }
+      for (const r of cases) {
+        const o = part("option", r.id + "　" + r.title, el("casesel"));
+        o.value = r.id;
+      }
+      function show(id) {
+        const i = cases.findIndex((x) => x.id === id),
+          r = cases[i],
+          pass = r.actual === "pass";
+        el("casesel").value = id;
+        txt("name", r.title);
+        txt("ref", r.design + "　/　" + r.theme);
+        txt(
+          "context",
+          (r.kind === "jewelry" ? "珠宝吊坠" : "木作面板") + "　·　" + r.factory + " 工坊",
+        );
+        txt("hash", "图样指纹　" + r.preview_sha256.slice(0, 10));
+        el("idea").src = r.image;
+        txt("heading", r.id + " · " + (pass ? "通过初判" : "需要调整"));
+        txt("label", pass ? "待工艺师复核" : "调整后复测通过");
+        el("label").classList.toggle("fail", !pass);
+        txt("finding", r.summary);
+        const faults = el("faults");
+        faults.replaceChildren();
+        for (const c of r.checks.filter((x) => !x.passed)) {
+          const block = part("div", "", faults, "card");
+          part("b", c.id + " · " + c.process + " / " + c.label, block);
+          part("p", c.reason, block);
+          part("p", "建议　" + c.fix, block);
+        }
+        if (pass) {
+          const block = part("div", "", faults, "card good");
+          part("p", "各项均满足此工坊的演示约束，派单前仍需签样。", block);
+        }
+        const pair = cases.find((x) => x.id !== id && x.design === r.design);
+        el("pair").hidden = !pair;
+        if (pair) {
+          txt("pair", "保留原尺寸，换至 " + pair.factory + " 工坊 → " + pair.id);
+          el("pair").onclick = () => show(pair.id);
+        }
+        el("dims").replaceChildren();
+        for (const d of r.dimensions) {
+          const tr = part("tr", "", el("dims"));
+          part("td", d.label + " " + d.unit, tr);
+          part("td", d.estimate, tr);
+          part("td", d.value, tr);
+          part("td", d.repair, tr, d.repair !== d.value ? "accent" : "");
+        }
+        el("basis").replaceChildren();
+        part("b", "人工预期与实测一致　", el("basis"));
+        part("span", r.reason + "。", el("basis"));
+        el("checks").replaceChildren();
+        txt("detail-title", "展开核对 " + r.checks.length + " 条规则与设备条件");
+        for (const c of r.checks)
+          part("li", c.id + " · " + (c.passed ? "通过" : "不通过") + "　" + c.reason, el("checks"));
+        txt("focus", "类案提示　·　" + r.model.focus);
+        txt(
+          "advice",
+          r.model.advice + "。参考 " + r.model.neighbors.map((c) => c.id).join("、") + "。",
+        );
+        el("prev").onclick = () => show(cases[(i + cases.length - 1) % cases.length].id);
+        el("next").onclick = () => show(cases[(i + 1) % cases.length].id);
+      }
+      el("casesel").onchange = (e) => show(e.target.value);
+      for (const [id, k] of Object.entries({ jewel: "GJ03", wood: "GW04", multi: "GJ07" }))
+        el(id).onclick = () => show(k);
+      show("GJ03");
+      function screenAt(i) {
+        const row = gallery[i];
+        el("still").src = row.image;
+        el("still").alt = row.label;
+        txt("caption", row.text);
+        for (const [n, b] of [...el("picker").children].entries())
+          b.setAttribute("aria-pressed", String(n === i));
+        el("frame").scrollLeft = 0;
+      }
+      gallery.forEach((row, i) => {
+        part("button", row.label, el("picker")).onclick = () => screenAt(i);
+      });
+      el("scale").onclick = () => {
+        txt("scale", el("frame").classList.toggle("zoom") ? "适应宽度" : "原图大小");
+      };
+      screenAt(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "mode": "local_demo",
+  "title": "全球青年设计共创赛 · 本地推演",
+  "notice": "全部作品、评审、复核、签样和数量均为合成演练。未举办真实赛事。仅限本地设计演示，不可商用，不得生产、销售或公开传播。",
+  "tracks": [
+    {"id": "jewelry", "name": "随身造型", "brief": "用弧线或花瓣组织一枚吊坠，说明佩戴方向、边缘和链扣连接。", "edition": 12},
+    {"id": "wood", "name": "室内构件", "brief": "为一片硬木嵌板设计浅浮雕，说明木纹、伸缩余量和边框试装。", "edition": 8}
+  ],
+  "criteria": [
+    {"id": "original", "name": "原创表达", "weight": 30},
+    {"id": "craft", "name": "工艺可行性", "weight": 30},
+    {"id": "use", "name": "使用体验", "weight": 15},
+    {"id": "material", "name": "材料利用", "weight": 10},
+    {"id": "process", "name": "共创过程记录", "weight": 15}
+  ],
+  "rules": {"minimum_score": 75, "minimum_craft": 7, "total_spread": 15, "criterion_spread": 4},
+  "panel": ["R1", "R2", "R3", "R4"],
+  "reviewers": ["V1", "V2"]
+}
